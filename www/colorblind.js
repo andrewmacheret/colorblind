@@ -47,7 +47,7 @@
     // start the split in the middle each time a filter gets turned on
     if (state.filter === Filters.normal && filter !== Filters.normal) setSplit(50);
     state.filter = filter;
-    history.replaceState(null, '', filter === Filters.normal ? location.pathname + location.search : '#' + filter.id);
+    history.replaceState(null, '', location.pathname + location.search + (filter === Filters.normal ? '' : '#' + filter.id));
     render();
   };
 
