@@ -4,7 +4,7 @@
 
 A web-based color blindness simulator, in plain JavaScript with an HTML canvas. No libraries.
 
-See it running at [https://andrewmacheret.com/projects/colorblind/](https://andrewmacheret.com/projects/colorblind/).
+See it running at [https://andrewmacheret.com/projects/colorblind/](https://andrewmacheret.com/projects/colorblind).
 
 ![Screenshot](www/screenshot.png?raw=true "Screenshot")
 
